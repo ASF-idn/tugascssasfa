@@ -1,0 +1,28 @@
+h2{
+    color: aqua;
+    text-align: center;
+}
+h3{
+    color: blueviolet;
+}
+p{
+    color: aquamarine;
+    text-align: center;
+}
+.hightlight{
+    text-align: center;
+    color: burlywood;
+}
+.motto{
+    text-align: center;
+    color: darksalmon;
+}
+#judul{
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif ;
+    color: bisque;
+    text-align: center;
+}
+#hobi{
+    text-align: left;
+    color: brown;
+}
