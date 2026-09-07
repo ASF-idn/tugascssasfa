@@ -1,0 +1,17 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: antiquewhite;
+}
+h1, h2 {
+    font-family: Arial, sans-serif;
+    color: #1d4c78;
+}
+h1, .deskripsi {
+    text-align: center;
+}
+.menu .item {
+    background-color: white;
+}
+.item:hover {
+    background-color: #aeb7c0;
+}
